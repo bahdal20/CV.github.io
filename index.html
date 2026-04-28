@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ibrahim Al-Bahdal - Senior Data Scientist specializing in large-scale analytics and AI solutions">
+    <title>Ibrahim Al-Bahdal | Senior Data Scientist</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #2563eb;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f9fafb;
+            --border-color: #e5e7eb;
+            --spacing: 1rem;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: white;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        /* Header */
+        header {
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .name {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+        }
+
+        .title {
+            font-size: 1.25rem;
+            color: var(--primary-color);
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .contact-item a {
+            color: var(--primary-color);
+            text-decoration: none;
+            word-break: break-word;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        .summary {
+            margin-top: 1rem;
+            padding: 1rem;
+            background: var(--bg-light);
+            border-left: 4px solid var(--primary-color);
+            line-height: 1.7;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 2.5rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--primary-color);
+            display: inline-block;
+        }
+
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .skill-category {
+            background: var(--bg-light);
+            padding: 1rem;
+            border-radius: 6px;
+        }
+
+        .skill-category h3 {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.5rem;
+        }
+
+        .skill-category p {
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            line-height: 1.5;
+        }
+
+        /* Experience */
+        .job {
+            margin-bottom: 2rem;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .job-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .company {
+            font-weight: 500;
+            color: var(--primary-color);
+        }
+
+        .duration {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            font-style: italic;
+        }
+
+        .job ul {
+            margin: 1rem 0 0 1.5rem;
+        }
+
+        .job li {
+            margin-bottom: 0.7rem;
+            color: var(--text-dark);
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        /* Education & Certifications */
+        .edu-item, .cert-item {
+            margin-bottom: 1rem;
+            padding: 0.75rem;
+            background: var(--bg-light);
+            border-radius: 4px;
+        }
+
+        .edu-item h3, .cert-item h3 {
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 0.25rem;
+        }
+
+        .edu-item p, .cert-item p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .certs-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 0.75rem;
+        }
+
+        .cert-item {
+            margin-bottom: 0;
+        }
+
+        /* Projects */
+        .project {
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: var(--bg-light);
+            border-radius: 6px;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .project h3 {
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .project ul {
+            margin-left: 1.5rem;
+        }
+
+        .project li {
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            color: var(--text-light);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border-color);
+            margin-top: 3rem;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 1.5rem 1rem;
+            }
+
+            .name {
+                font-size: 1.75rem;
+            }
+
+            .title {
+                font-size: 1rem;
+            }
+
+            .contact-info {
+                gap: 1rem;
+                font-size: 0.85rem;
+            }
+
+            h2 {
+                font-size: 1.25rem;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .job-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .duration {
+                margin-top: -0.5rem;
+            }
+
+            header {
+                margin-bottom: 2rem;
+                padding-bottom: 1.5rem;
+            }
+
+            section {
+                margin-bottom: 2rem;
+            }
+
+            .certs-list {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Print Friendly */
+        @media print {
+            body {
+                background: white;
+            }
+
+            a {
+                color: var(--primary-color);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1 class="name">Ibrahim Al-Bahdal</h1>
+            <p class="title">Senior Data Scientist | Driving AI Solutions for Impact | End-to-End Automation</p>
+
+            <div class="contact-info">
+                <div class="contact-item">📍 Riyadh, Saudi Arabia</div>
+                <div class="contact-item">📱 <a href="tel:+966500160304">+966 500 160 304</a></div>
+                <div class="contact-item">💼 <a href="https://www.linkedin.com/in/bahdal" target="_blank">LinkedIn</a></div>
+                <div class="contact-item">📧 <a href="mailto:Bahdal20@gmail.com">Bahdal20@gmail.com</a></div>
+            </div>
+
+            <div class="summary">
+                Senior Data Scientist specializing in large-scale analytics, time-series modeling, and AI-driven efficiency programs in Saudi Arabia's government energy sector. 6+ years delivering end-to-end solutions, from 700 GB data pipelines to executive-level reporting, with a proven track record of measurable impact, including SAR 26 million in electricity savings. Adept at translating complex data into actionable decisions aligned with Vision 2030 goals.
+            </div>
+        </header>
+
+        <!-- Core Skills -->
+        <section>
+            <h2>Core Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Languages & Data</h3>
+                    <p>Python, Pandas, SQL, APIs, Statistical Analysis</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Analytics & ML</h3>
+                    <p>Time-series Analysis, Geospatial Analytics, Clustering, Anomaly Detection, OCR, Transformers (HuggingFace)</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Stack</h3>
+                    <p>Jupyter, Git, Docker, Excel Automation</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Cloud</h3>
+                    <p>Google Cloud Platform (BigQuery, Vertex AI)</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Automation</h3>
+                    <p>Data Pipelines, Workflow Automation, Cross-system Data Sync</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Domain</h3>
+                    <p>Executive Reporting, Energy Analytics, Government Operations</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Experience -->
+        <section>
+            <h2>Professional Experience</h2>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Senior Data Scientist</div>
+                        <div class="company">Ministry of Energy, Riyadh</div>
+                    </div>
+                    <div class="duration">6+ years</div>
+                </div>
+                <ul>
+                    <li><strong>Led a large-scale government initiative</strong> to detect electricity overconsumption in mosques using geospatial and time-series analytics.</li>
+                    <li>Replaced fixed thresholds with historical consumption models when mosque size data was unavailable, improving violation detection accuracy from <strong>75% to 90%</strong>. Prioritized highest-risk cases, enabling the site-visiting team to reduce field effort by <strong>95%</strong>.</li>
+                    <li>Built automated pipelines to process <strong>700+ GB</strong> of smart meter data spanning 3 years, enabling scalable detection and result validation.</li>
+                    <li>Supported estimated savings of <strong>SAR 26 million</strong> through data-driven identification of inefficient electricity usage.</li>
+                    <li>Contributed to validation of <strong>400+ mosques</strong>, with rollout continuing to expand.</li>
+                    <li>Architected a modular time-series template adopted as an internal standard across 3 government programs (solar panels, street lighting, and government schools), reducing delivery time by at least <strong>40%</strong>.</li>
+                    <li>Designed a compression and indexing approach that reduced annual 200+ GB dataset size by <strong>~12x</strong>, eliminating storage and loading bottlenecks. The standardized data management pattern was adopted across projects, improving scalability and reducing processing overhead.</li>
+                    <li>Delivered executive-level presentations to senior Ministry stakeholders, improving actionability and trust in analytical outputs.</li>
+                    <li>Contributed to the General Administration's AI strategy and programs aligned with Ministry objectives.</li>
+                    <li>Designed a multi-metric workforce localization and forecasting system to support Saudization planning and decision-making.</li>
+                    <li>Gained hands-on exposure to CI/CD pipelines and Docker-based workflows.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">SCADA Engineer</div>
+                        <div class="company">Saudi Electricity Company, Riyadh</div>
+                    </div>
+                    <div class="duration">4+ years</div>
+                </div>
+                <ul>
+                    <li>Created a browser-triggered alarm system to improve team response time.</li>
+                    <li>Developed semi-automated data processing solutions using Microsoft Excel.</li>
+                    <li>Automated daily data synchronization, reducing sync time by <strong>60%</strong>.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Web Developer</div>
+                        <div class="company">Asharqia Chamber, Dammam</div>
+                    </div>
+                    <div class="duration">2+ years</div>
+                </div>
+                <ul>
+                    <li>Designed and developed internal websites using ASP.NET and C#.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section>
+            <h2>Education</h2>
+            <div class="edu-item">
+                <h3>BS in Computer Science</h3>
+                <p>King Fahd University of Petroleum and Minerals, Dhahran</p>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section>
+            <h2>Certifications & Courses</h2>
+            <div class="certs-list">
+                <div class="cert-item">
+                    <h3>Machine Learning Specialization</h3>
+                    <p>DeepLearning.AI</p>
+                </div>
+                <div class="cert-item">
+                    <h3>Probability & Statistics for ML & Data Science</h3>
+                    <p>DeepLearning.AI</p>
+                </div>
+                <div class="cert-item">
+                    <h3>Neural Networks and Deep Learning</h3>
+                    <p>DeepLearning.AI</p>
+                </div>
+                <div class="cert-item">
+                    <h3>LLMs, Fine-tuning, Transformers</h3>
+                    <p>HuggingFace</p>
+                </div>
+                <div class="cert-item">
+                    <h3>SCADA Management & Oracle Database and OAG</h3>
+                    <p>Alstom</p>
+                </div>
+                <div class="cert-item">
+                    <h3>Project Management</h3>
+                    <p>Leoron</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Personal Project -->
+        <section>
+            <h2>Personal Projects</h2>
+            <div class="project">
+                <h3>Quantitative Trading Automation</h3>
+                <ul>
+                    <li>Designed and built an automated trading system for digital assets; evaluated multiple strategies on train/test datasets and deployed the best-performing in a live execution workflow.</li>
+                    <li>Implemented trade decision logic, portfolio allocation, and rebalancing; built Google Sheets logging for portfolio state and trade history with Telegram alerts for critical notifications.</li>
+                    <li>Improved risk-adjusted performance versus benchmark, achieving comparable returns with lower portfolio risk.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>This CV is optimized for web viewing. Last updated: April 2026</p>
+        </footer>
+    </div>
+</body>
+</html>
