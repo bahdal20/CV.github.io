@@ -110,6 +110,39 @@
             background: #1d4ed8;
         }
 
+        /* QR Code Section */
+        .qr-section {
+            text-align: center;
+            padding: 2rem;
+            background: var(--bg-light);
+            border-radius: 6px;
+            margin-top: 2rem;
+        }
+
+        .qr-section h2 {
+            border-bottom: 2px solid var(--primary-color);
+            display: inline-block;
+        }
+
+        .qr-container {
+            margin-top: 1.5rem;
+        }
+
+        .qr-image {
+            width: 200px;
+            height: 200px;
+            border: 2px solid var(--primary-color);
+            border-radius: 6px;
+            padding: 10px;
+            background: white;
+        }
+
+        .qr-container p {
+            margin-top: 1rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
         /* Sections */
         section {
             margin-bottom: 2.5rem;
@@ -489,6 +522,15 @@
                     <li>Implemented trade decision logic, portfolio allocation, and rebalancing; built Google Sheets logging for portfolio state and trade history with Telegram alerts for critical notifications.</li>
                     <li>Improved risk-adjusted performance versus benchmark, achieving comparable returns with lower portfolio risk.</li>
                 </ul>
+            </div>
+        </section>
+
+        <!-- QR Code Section -->
+        <section class="qr-section">
+            <h2>Share This CV</h2>
+            <div class="qr-container">
+                <img src="qr-code.png" alt="QR Code to CV" class="qr-image">
+                <p>Scan to view CV online</p>
             </div>
         </section>
 
